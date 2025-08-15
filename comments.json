@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "postId": 1,
+    "name": "Test",
+    "email": "test@example.com",
+    "body": "Test comment"
+  },
+  {
+    "id": 2,
+    "postId": 1,
+    "name": "User",
+    "email": "user@example.com",
+    "body": "Another comment"
+  }
+]
